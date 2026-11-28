@@ -221,17 +221,17 @@ El máximo de transcodificaciones simultáneas ha sido dos y no han quedado plaz
 
 Resumen obtenido en la consola:
 
-![Captura de la consola](img/consola 1.png)
+![Captura de la consola](img/consola_1.png)
 
 **Evidencia:** pendiente de adjuntar captura de consola.
 
 ### 7.3. Ejecución 2
 
-![Captura de la consola](img/consola 2.png)
+![Captura de la consola](img/consola_2.png)
 
 ### 7.4. Ejecución 3
 
-![Captura de la consola](img/consola 3.png)
+![Captura de la consola](img/consola_3.png)
 
 ## 8. Reflexión técnica
 
