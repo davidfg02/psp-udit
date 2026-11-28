@@ -221,32 +221,17 @@ El máximo de transcodificaciones simultáneas ha sido dos y no han quedado plaz
 
 Resumen obtenido en la consola:
 
-```text
-=== RESUMEN FINAL ===
-Tareas enviadas: 6
-Tareas completadas: 6
-Máximo simultáneo observado: 2
-Operaciones activas al finalizar: 0
-intro.mp4: COMPLETADO
-teaser.mp4: COMPLETADO
-episodio-1.mp4: COMPLETADO
-creditos.mp4: COMPLETADO
-avance.mp4: COMPLETADO
-final.mp4: COMPLETADO
-Comprobación final: OK
-
-Process finished with exit code 0
-```
+![Captura de la consola](img/consola 1.png)
 
 **Evidencia:** pendiente de adjuntar captura de consola.
 
 ### 7.3. Ejecución 2
 
-Pendiente de realizar y adjuntar evidencia.
+![Captura de la consola](img/consola 2.png)
 
 ### 7.4. Ejecución 3
 
-Pendiente de realizar y adjuntar evidencia.
+![Captura de la consola](img/consola 3.png)
 
 ## 8. Reflexión técnica
 
